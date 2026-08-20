@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settling-as-a-Service — BorderPlus</title>
+<meta name="description" content="Every appointment, form and deadline of your first three years in Germany, handled by one coordinator. Settlement support for internationally-recruited nurses.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="css/borderplus-tokens.css">
+<link rel="stylesheet" href="css/seaas.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ Header ============ -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a href="#main"><img class="hdr__logo hdr__logo--light" src="img/borderplus-logo.png" alt="BorderPlus"></a>
+    <div class="hdr__right">
+      <a class="hdr__link ulink" href="#included">What's included</a>
+      <button class="btn hdr__cta js-open" data-flavour="plan" data-loc="header">Start my plan</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="hero__media">
+    <picture>
+      <source srcset="img/hero-germany.avif" type="image/avif">
+      <img src="img/hero-germany.jpg" alt="" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="wrap hero__in">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <span class="hero__badge reveal d1">New from BorderPlus</span>
+        <h1 class="reveal d2">You look after your patients.<br>We'll look after everything else.</h1>
+        <p class="hero__sub reveal d3">Every appointment, form and deadline of your first three years in Germany &mdash; handled by one coordinator who knows your case.</p>
+        <div class="hero__cta reveal d4">
+          <button class="btn btn--light js-open" data-flavour="plan" data-loc="hero">Start my settlement plan <span class="arrow">&rarr;</span></button>
+          <button class="btn btn--ghost js-open" data-flavour="question" data-loc="hero-ask">Ask a question</button>
+        </div>
+        <p class="hero__note reveal d5">Free to start. No documents needed.</p>
+      </div>
+
+      <aside class="expect reveal d4" aria-label="What to expect">
+        <span class="expect__hd">Your path to settlement</span>
+        <ul class="expect__list">
+          <li><span class="expect__when">Week 1</span><span class="expect__what">Registering your address is what unlocks your bank, your salary and your permit.</span></li>
+          <li><span class="expect__when">Month 1</span><span class="expect__what">Without a tax ID, your first payslip is taxed at the highest class.</span></li>
+          <li><span class="expect__when">Month 6</span><span class="expect__what">A non-EU driving licence stops being valid six months after you register.</span></li>
+          <li><span class="expect__when">Year 2</span><span class="expect__what">Your first tax return usually comes back with money in it.</span></li>
+          <li><span class="expect__when">Year 3</span><span class="expect__what">Permanent residence can arrive at 21 months with B1 German.</span></li>
+        </ul>
+        <p class="expect__foot">We know all of it. That is the whole job.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Trust ============ -->
+<section class="trust">
+  <div class="wrap trust__row">
+    <div class="trust__it">
+      <span class="trust__ico"><img src="img/heart-outline.svg" alt=""></span>
+      <div>
+        <div class="trust__v"><strong data-placeholder="true">1,000+</strong> nurses settled in Germany with us</div>
+      </div>
+    </div>
+    <div class="trust__it">
+      <span class="trust__ico"><img src="img/paper-plane-outline.svg" alt=""></span>
+      <div>
+        <div class="trust__v"><strong>We start before you fly</strong> &mdash; the hardest papers are easier from home</div>
+      </div>
+    </div>
+    <div class="trust__it">
+      <span class="trust__ico"><img src="img/sparkles-outline.svg" alt=""></span>
+      <div>
+        <div class="trust__v"><strong>Begin wherever you are</strong> &mdash; day one, or two years in</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ The first four ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">The first four</span>
+      <h2>Four things unlock everything else</h2>
+      <p>We start them before you fly and finish them in your first two weeks.</p>
+    </div>
+    <div class="four">
+      <div class="four__item reveal"><span class="four__ico"><img src="img/id-card-outline.svg" alt=""></span><span class="four__n">1</span><h3 lang="de">Anmeldung</h3><p>City registration</p><span class="four__more">A booked appointment at the town hall &mdash; the address on your <i>Meldebescheinigung</i> is what your bank, employer and tax office all reference.</span></div>
+      <div class="four__item reveal"><span class="four__ico"><img src="img/receipt-outline.svg" alt=""></span><span class="four__n">2</span><h3 lang="de">Steuer-ID</h3><p>So your salary is taxed right</p><span class="four__more">Issued by post after your <i>Anmeldung</i>. Without it your employer defaults you to tax class VI &mdash; the highest bracket &mdash; and it is painful to unwind later.</span></div>
+      <div class="four__item reveal"><span class="four__ico"><img src="img/wallet-outline.svg" alt=""></span><span class="four__n">3</span><h3>Bank account</h3><p>Before your first payday</p><span class="four__more">A German IBAN with a debit card and app. We book with the bank that has no paper forms and English support &mdash; and get you set up before your first salary hits.</span></div>
+      <div class="four__item reveal"><span class="four__ico"><img src="img/medkit-outline.svg" alt=""></span><span class="four__n">4</span><h3>Health insurance</h3><p>Covered from week one</p><span class="four__more">Public statutory cover (TK, AOK or Barmer). We enrol you before you land, so your <i>Gesundheitskarte</i> is waiting and hospitals bill directly &mdash; no upfront payment, ever.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Story — revealed one line at a time on scroll ============ -->
+<section class="section story">
+  <div class="wrap">
+    <p class="story__l">You trained for years to do this work.</p>
+    <p class="story__l">Then Germany asked for <span class="hl">paperwork</span>.</p>
+    <p class="story__l">An <span class="hl">address registration</span>. A <span class="hl">tax ID</span>. A <span class="hl">permit</span>. A <span class="hl">recognition file</span>.</p>
+    <p class="story__l story__l--dim">Each one blocking the next. Each with a deadline <em class="mark">nobody mentions</em>.</p>
+    <p class="story__l">We start <span class="hl">before you land</span>, and we don't stop at the airport.</p>
+    <p class="story__l story__l--hi">Three years later: permanent residence, and <span class="hl hl--hi">not one missed deadline</span>.</p>
+  </div>
+</section>
+
+<!-- ============ Marquee — the breadth, without a wall of text ============ -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__row">
+    <div class="marquee__set">
+      <span>Anmeldung</span><span>Steuer-ID</span><span>Aufenthaltstitel</span><span>Berufsanerkennung</span><span>Krankenversicherung</span><span>Mietvertrag</span><span>Haftpflicht</span><span>Lohnsteuererkl&auml;rung</span><span>F&uuml;hrungszeugnis</span><span>Familiennachzug</span><span>Kindergeld</span><span>Niederlassungserlaubnis</span>
+    </div>
+    <div class="marquee__set">
+      <span>Anmeldung</span><span>Steuer-ID</span><span>Aufenthaltstitel</span><span>Berufsanerkennung</span><span>Krankenversicherung</span><span>Mietvertrag</span><span>Haftpflicht</span><span>Lohnsteuererkl&auml;rung</span><span>F&uuml;hrungszeugnis</span><span>Familiennachzug</span><span>Kindergeld</span><span>Niederlassungserlaubnis</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ What we handle — master/detail ============ -->
+<section class="section" id="included">
+  <div class="wrap sec">
+      <div class="sec__hd reveal">
+        <div class="sec__hd__in">
+        <span class="eyebrow">What's included</span>
+        <h2>Six things we take off your hands</h2>
+        <p>We book the appointments, prepare the forms, translate the documents &mdash; and come with you to the counter.</p>
+        <button class="btn btn--primary js-open" data-flavour="plan" data-loc="included">Start my plan <span class="arrow">&rarr;</span></button>
+        </div>
+      </div>
+      <div class="sec__body">
+
+    <div class="mx reveal js-mx" role="tablist" aria-label="What's included">
+        <button class="mx__t is-on" type="button" role="tab" aria-selected="true" aria-controls="inc-p0" id="inc-t0" data-mx="0">
+          <h3>Arrive and get registered</h3>
+          <p>The two weeks that unblock everything else.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p is-on" id="inc-p0" role="tabpanel" aria-labelledby="inc-t0" data-mx="0">
+          <h4>Arrive and get registered</h4>
+          <p class="mx__lead">The two weeks that unblock everything else.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Airport pickup, SIM, transport pass and your first set of keys</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Furnished temporary housing near your hospital</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Anmeldung</i> — your city registration, booked and accompanied</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your <i lang="de">Meldebescheinigung</i> and <i lang="de">Steuer-ID</i>, chased until they arrive</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Orientation: shifts, emergency numbers, pharmacy, community</span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="inc-p1" id="inc-t1" data-mx="1">
+          <h3>Get your papers in order</h3>
+          <p>The <i lang="de">Beh&ouml;rdeng&auml;nge</i>, done right the first time.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="inc-p1" role="tabpanel" aria-labelledby="inc-t1" data-mx="1">
+          <h4>Get your papers in order</h4>
+          <p class="mx__lead">The <i lang="de">Beh&ouml;rdeng&auml;nge</i>, done right the first time.</p>
+          <span class="chip">With a licensed partner</span>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Aufenthaltstitel</i> — residence permit, appointment to collection</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Berufsanerkennung</i> — recognition as a <i lang="de">Pflegefachkraft</i></span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Sworn translations and apostilles for every certificate</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Driving licence converted inside the window <span class="cite">&sect;29 FeV</span></span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A document vault, scanned and expiry-tracked</span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="inc-p2" id="inc-t2" data-mx="2">
+          <h3>Get paid properly</h3>
+          <p>So your first payslip is right, and your tax return is worth filing.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="inc-p2" role="tabpanel" aria-labelledby="inc-t2" data-mx="2">
+          <h4>Get paid properly</h4>
+          <p class="mx__lead">So your first payslip is right, and your tax return is worth filing.</p>
+          <span class="chip">With a licensed partner</span>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A German account open before your first salary run</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>The right <i lang="de">Steuerklasse</i>, chosen with a licensed adviser</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your <i lang="de">Lohnabrechnung</i> explained line by line</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Annual tax return via a <i lang="de">Lohnsteuerhilfeverein</i></span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>SCHUFA and credit history, built deliberately</span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="inc-p3" id="inc-t3" data-mx="3">
+          <h3>Get a home of your own</h3>
+          <p>From a temporary room to a lease in your name.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="inc-p3" role="tabpanel" aria-labelledby="inc-t3" data-mx="3">
+          <h4>Get a home of your own</h4>
+          <p class="mx__lead">From a temporary room to a lease in your name.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Temporary accommodation from day one</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Flat search across the portals and our landlord network</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your application dossier, prepared and complete</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Viewings attended with you, in German</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your <i lang="de">Mietvertrag</i> reviewed before you sign</span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="inc-p4" id="inc-t4" data-mx="4">
+          <h3>Get covered, and get a doctor</h3>
+          <p>Insured from week one, with a GP who's taking patients.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="inc-p4" role="tabpanel" aria-labelledby="inc-t4" data-mx="4">
+          <h4>Get covered, and get a doctor</h4>
+          <p class="mx__lead">Insured from week one, with a GP who's taking patients.</p>
+          <span class="chip">With a licensed partner</span>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Krankenversicherung</i> and your <i lang="de">Gesundheitskarte</i></span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Haftpflichtversicherung</i> — the cover landlords expect</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A <i lang="de">Hausarzt</i> near you, accepting new patients</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>How sick leave works, before you need it <span class="cite">&sect;5 EntgFG</span></span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="inc-p5" id="inc-t5" data-mx="5">
+          <h3>Stay, and keep staying</h3>
+          <p>The calendar that means you never miss a window.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="inc-p5" role="tabpanel" aria-labelledby="inc-t5" data-mx="5">
+          <h4>Stay, and keep staying</h4>
+          <p class="mx__lead">The calendar that means you never miss a window.</p>
+          <span class="chip">With a licensed partner</span>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Every permit and licence tracked, with a 90-day warning</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Renewals prepared and submitted, not remembered late</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Changing employers without putting your permit at risk</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your route to permanent residence, mapped from year one</span></li>
+          </ul>
+        </div>
+    </div>
+
+    <p class="signpost reveal">Bringing your family? <a class="ulink btn-link" href="#family">See the family track &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+<!-- ============ Three years — same master/detail pattern ============ -->
+<section class="section section--tint" id="timeline">
+  <div class="wrap sec">
+    <div class="sec__hd reveal">
+      <div class="sec__hd__in">
+        <span class="eyebrow">The order it happens in</span>
+        <h2>Your first three years, in order</h2>
+        <p>This is the sequence the German system imposes. Each step unlocks the next.</p>
+        <div class="tl__switch">
+          <button type="button" class="sw" id="famSwitch" role="switch" aria-checked="false">
+            <span class="sw__track"><span class="sw__knob"></span></span>
+            <span class="sw__lbl">Include my family</span>
+          </button>
+        </div>
+        <p class="tl__hint">See what changes when they come too.</p>
+      </div>
+    </div>
+    <div class="sec__body">
+      <div class="tl" id="tl">
+      <div class="mx reveal js-mx" role="tablist" aria-label="Your first three years">
+        <button class="mx__t is-on" type="button" role="tab" aria-selected="true" aria-controls="tl-p0" id="tl-t0" data-mx="0">
+          <h3>Before you fly</h3>
+          <p>The papers that are far easier to get at home</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p is-on" id="tl-p0" role="tabpanel" aria-labelledby="tl-t0" data-mx="0">
+          <h4>Before you fly</h4>
+          <p class="mx__lead">The papers that are far easier to get at home</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Apostilles and sworn translations of every certificate</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your visa and entry documents</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Temporary housing lined up for the day you land</span></li>
+          </ul>
+          <div class="mx__fam"><b>If your family is coming</b>Marriage and birth certificates apostilled now &mdash; this is the single thing people most regret leaving behind.</div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="tl-p1" id="tl-t1" data-mx="1">
+          <h3>Week 1&ndash;2</h3>
+          <p>The fortnight that unlocks the rest</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="tl-p1" role="tabpanel" aria-labelledby="tl-t1" data-mx="1">
+          <h4>Week 1&ndash;2</h4>
+          <p class="mx__lead">The fortnight that unlocks the rest</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Anmeldung</i> — your city registration</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Bank account opened</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Health insurance enrolled</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>SIM and transport pass</span></li>
+          </ul>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="tl-p2" id="tl-t2" data-mx="2">
+          <h3>Month 1&ndash;3</h3>
+          <p>Getting official</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="tl-p2" role="tabpanel" aria-labelledby="tl-t2" data-mx="2">
+          <h4>Month 1&ndash;3</h4>
+          <p class="mx__lead">Getting official</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Steuer-ID</i> tracked until it arrives</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Residence permit collected</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A <i lang="de">Hausarzt</i> who is taking patients</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your first payslip checked line by line</span></li>
+          </ul>
+          <div class="mx__fam"><b>If your family is coming</b>We work backwards from the date you want them here, and tell you when to start.</div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="tl-p3" id="tl-t3" data-mx="3">
+          <h3>Month 3&ndash;12</h3>
+          <p>Settling in properly</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="tl-p3" role="tabpanel" aria-labelledby="tl-t3" data-mx="3">
+          <h4>Month 3&ndash;12</h4>
+          <p class="mx__lead">Settling in properly</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Recognition as a <i lang="de">Pflegefachkraft</i> under way</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Permanent flat found, lease reviewed</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>SCHUFA and credit history building</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Driving licence converted in time</span></li>
+          </ul>
+          <div class="mx__fam"><b>If your family is coming</b>Your spouse's A1 German starts, and we look for a flat that clears the living-space rule.</div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="tl-p4" id="tl-t4" data-mx="4">
+          <h3>Year 2</h3>
+          <p>The first full cycle</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="tl-p4" role="tabpanel" aria-labelledby="tl-t4" data-mx="4">
+          <h4>Year 2</h4>
+          <p class="mx__lead">The first full cycle</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your first tax return &mdash; usually a refund</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your first permit renewal</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Recognition complete</span></li>
+          </ul>
+          <div class="mx__fam"><b>If your family is coming</b>Visa dossiers lodged, <i lang="de">Kita</i> or school place secured, <i lang="de">Familienversicherung</i> set up.</div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="tl-p5" id="tl-t5" data-mx="5">
+          <h3>Year 3</h3>
+          <p>It stops being a thing you think about</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="tl-p5" role="tabpanel" aria-labelledby="tl-t5" data-mx="5">
+          <h4>Year 3</h4>
+          <p class="mx__lead">It stops being a thing you think about</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Second renewal, handled in the background</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Permanent residence, if you qualify</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>The paperwork year is behind you</span></li>
+          </ul>
+          <div class="mx__fam"><b>If your family is coming</b>Family settled, <i lang="de">Kindergeld</i> running.</div>
+        </div>
+      </div>
+    </div>
+      <p class="tl__cap reveal" id="tlCap">You do one thing in all of this: show up and sign.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Family ============ -->
+<section class="section" id="family">
+  <div class="wrap">
+    <div class="fam reveal">
+      <div>
+        <span class="eyebrow">Family reunification</span>
+        <h2>Bringing your family? Start earlier than you think.</h2>
+        <p class="fam__lead"><i lang="de">Familiennachzug</i> is slow because of what has to be true <em>before</em> you apply:</p>
+        <ul class="fam__list">
+          <li><img src="img/checkmark.svg" alt=""><span>Enough income, evidenced</span></li>
+          <li><img src="img/checkmark.svg" alt=""><span>A flat with enough living space <span class="cite">&sect;2(4) AufenthG</span></span></li>
+          <li><img src="img/checkmark.svg" alt=""><span>An A1 German certificate for your spouse <span class="cite">&sect;30 AufenthG</span></span></li>
+          <li><img src="img/checkmark.svg" alt=""><span>Certificates apostilled in a country you've left</span></li>
+        </ul>
+        <button class="btn btn--primary js-open" data-flavour="plan" data-interest="Family reunification" data-loc="family">Talk to us about your family <span class="arrow">&rarr;</span></button>
+      </div>
+      <div class="fam__art"><img src="img/dolphin.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section class="section section--sunken">
+  <div class="wrap sec">
+    <div class="sec__hd reveal">
+      <div class="sec__hd__in">
+        <span class="eyebrow">How it works</span>
+        <h2>Four steps. The first takes two minutes.</h2>
+        <p>You do not need documents, a plan, or a decision to start.</p>
+        <button class="btn btn--primary js-open" data-flavour="question" data-loc="how">Ask a question <span class="arrow">&rarr;</span></button>
+      </div>
+    </div>
+    <div class="sec__body">
+      <div class="steps">
+      <div class="step reveal"><div class="step__n">01</div><h3>Tell us where you are</h3><p>No documents needed. Already here two years? Start from there.</p></div>
+      <div class="step reveal"><div class="step__n">02</div><h3>We send your plan</h3><p>Every deadline you're facing, in order, with dates.</p></div>
+      <div class="step reveal"><div class="step__n">03</div><h3>We execute it</h3><p>Appointments booked, forms prepared, and we come with you.</p></div>
+      <div class="step reveal"><div class="step__n">04</div><h3>You get on with nursing</h3><p>Which is what you came here to do.</p></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Ours / partner ============ -->
+<section class="section">
+  <div class="wrap sec">
+    <div class="sec__hd reveal">
+      <div class="sec__hd__in">
+        <span class="eyebrow">Where the line sits</span>
+        <h2>One team, and a licensed partner where the law requires one</h2>
+        <p>In Germany that distinction is a legal one, so we are precise about it.</p>
+      </div>
+    </div>
+    <div class="sec__body">
+      <div class="split reveal">
+        <div>
+          <h3>Your BorderPlus coordinator</h3>
+          <ul>
+            <li><img src="img/checkmark.svg" alt=""><span>Books and attends your government appointments</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Assists with filling in and filing your forms</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Translates and certifies your documents</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Finds and secures your housing</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Tracks every deadline and renewal</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Answers your questions in your language</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>A licensed partner, briefed by us</h3>
+          <ul>
+            <li><img src="img/checkmark.svg" alt=""><span>Immigration advice &mdash; a <i lang="de">Rechtsanwalt</i></span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Your tax return &mdash; a <i lang="de">Lohnsteuerhilfeverein</i></span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Insurance &mdash; a broker registered under &sect;34d GewO</span></li>
+            <li><img src="img/checkmark.svg" alt=""><span>Anything that legally requires a licence</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="partners reveal" data-placeholder="true">
+        <span class="eyebrow">Who we work with</span>
+        <div class="partners__row">
+          <span class="partners__slot">Immigration law firm</span>
+          <span class="partners__slot"><i lang="de">Lohnsteuerhilfeverein</i></span>
+          <span class="partners__slot">Insurance broker</span>
+          <span class="partners__slot">Sworn translators</span>
+        </div>
+        <p class="partners__note">Partner names and logos go here once agreements are signed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Money ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="money reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>One price, agreed before we start</h2>
+      <div class="money__grid">
+        <div>
+          <h3>What you pay</h3>
+          <ul>
+            <li>One fee for your plan, quoted up front and fixed</li>
+            <li>Official costs — permits, apostilles, translations — passed through at exactly what they cost</li>
+          </ul>
+        </div>
+        <div class="money__no">
+          <h3>Good to know</h3>
+          <ul>
+            <li>Nothing you pay us is ever tied to your job</li>
+            <li>We take no commission from any bank, insurer or landlord</li>
+          </ul>
+        </div>
+      </div>
+      <p class="money__foot">If your employer is paying, nothing changes for you — same plan, same coordinator, and your case stays yours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Plans — same master/detail pattern ============ -->
+<section class="section section--tint" id="plans">
+  <div class="wrap sec">
+    <div class="sec__hd reveal">
+      <div class="sec__hd__in">
+        <span class="eyebrow">Plans</span>
+        <h2>Choose how far you want us with you</h2>
+        <p>Every plan covers the same six things. The difference is how long we stay &mdash; and family can be added to any of them.</p>
+      </div>
+    </div>
+    <div class="sec__body">
+      <div class="mx reveal js-mx" role="tablist" aria-label="Plans">
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="pl-p0" id="pl-t0" data-mx="0">
+          <h3>Arrival</h3>
+          <p>First 90 days &middot; You've just landed, or you land soon.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="pl-p0" role="tabpanel" aria-labelledby="pl-t0" data-mx="0">
+          <h4>Arrival</h4>
+          <p class="mx__lead">First 90 days &middot; You've just landed, or you land soon.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Landing and your first 14 days</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Registration, residence permit and documents</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Bank account, insurance and your first payslip</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Temporary housing</span></li>
+          </ul>
+          <div class="mx__foot">
+            <div class="mx__price">Price on a call</div>
+            <button class="btn btn--primary js-open" data-flavour="plan" data-interest="Arrival — first 90 days" data-loc="plan-0">Start my plan <span class="arrow">&rarr;</span></button>
+          </div>
+        </div>
+        <button class="mx__t is-on" type="button" role="tab" aria-selected="true" aria-controls="pl-p1" id="pl-t1" data-mx="1">
+          <span class="mx__tag">Most chosen</span>
+          <h3>First year</h3>
+          <p>12 months &middot; The year everything happens in.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p is-on" id="pl-p1" role="tabpanel" aria-labelledby="pl-t1" data-mx="1">
+          <h4>First year</h4>
+          <p class="mx__lead">12 months &middot; The year everything happens in.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Everything in Arrival</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Permanent flat search and lease review</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Tax class and your first tax return</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Recognition as a <i lang="de">Pflegefachkraft</i></span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A named coordinator</span></li>
+          </ul>
+          <div class="mx__foot">
+            <div class="mx__price">Price on a call</div>
+            <button class="btn btn--primary js-open" data-flavour="plan" data-interest="First year" data-loc="plan-1">Start my plan <span class="arrow">&rarr;</span></button>
+          </div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="pl-p2" id="pl-t2" data-mx="2">
+          <h3>All three years</h3>
+          <p>To permanent residence &middot; You want it handled until it's done.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="pl-p2" role="tabpanel" aria-labelledby="pl-t2" data-mx="2">
+          <h4>All three years</h4>
+          <p class="mx__lead">To permanent residence &middot; You want it handled until it's done.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Everything in First year</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Every renewal, tracked and filed</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Every year's tax return</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your permanent residence application</span></li>
+          </ul>
+          <div class="mx__foot">
+            <div class="mx__price">Price on a call</div>
+            <button class="btn btn--primary js-open" data-flavour="plan" data-interest="All three years" data-loc="plan-2">Start my plan <span class="arrow">&rarr;</span></button>
+          </div>
+        </div>
+        <button class="mx__t" type="button" role="tab" aria-selected="false" aria-controls="pl-p3" id="pl-t3" data-mx="3">
+          <span class="mx__tag mx__tag--add">Add-on</span>
+          <h3>Family reunification</h3>
+          <p>Add on to any plan &middot; Bring your spouse and children whenever you're ready.</p>
+          <span class="mx__go">&rarr;</span>
+        </button>
+        <div class="mx__p" id="pl-p3" role="tabpanel" aria-labelledby="pl-t3" data-mx="3">
+          <h4>Family reunification</h4>
+          <p class="mx__lead">Add on to any plan &middot; Bring your spouse and children whenever you're ready.</p>
+          <ul>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Eligibility and timing, planned backwards from your target date</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Spouse and child visa dossiers, apostilles included</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>Your spouse's A1 German, taught in the BorderPlus app</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span>A flat that clears the living-space rule</span></li>
+          <li><img src="img/checkmark-circle.svg" alt=""><span><i lang="de">Kita</i> or school place, <i lang="de">Kindergeld</i>, family health cover</span></li>
+          </ul>
+          <div class="mx__foot">
+            <div class="mx__price">Price on a call</div>
+            <button class="btn btn--primary js-open" data-flavour="plan" data-interest="Family reunification" data-loc="plan-3">Add the family track <span class="arrow">&rarr;</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Proof (commented out until real data + real testimonials exist) ============ -->
+<!--
+<!—  ============ Proof ============  —>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head section-head--center reveal"><h2 data-placeholder="true">[Nurses who've already done this]</h2></div>
+    <div class="quotes reveal">
+      <div class="quote"><p data-placeholder="true">"[Quote placeholder 1]"</p><div class="quote__who"><div class="quote__av"></div><span data-placeholder="true">[Name], [Role], [City]</span></div></div>
+      <div class="quote"><p data-placeholder="true">"[Quote placeholder 2]"</p><div class="quote__who"><div class="quote__av"></div><span data-placeholder="true">[Name], [Role], [City]</span></div></div>
+      <div class="quote"><p data-placeholder="true">"[Quote placeholder 3]"</p><div class="quote__who"><div class="quote__av"></div><span data-placeholder="true">[Name], [Role], [City]</span></div></div>
+    </div>
+    <div class="stats reveal">
+      <div><b data-placeholder="true">[X]</b><span>nurses settled</span></div>
+      <div><b data-placeholder="true">[X]</b><span>appointments handled</span></div>
+      <div><b data-placeholder="true">[X]%</b><span>still in post after two years</span></div>
+      <div><b data-placeholder="true">[X]</b><span>families reunited</span></div>
+    </div>
+    <p class="press" data-placeholder="true">Press logos go here if there's coverage worth showing. Otherwise delete this line.</p>
+  </div>
+</section>
+-->
+
+<!-- ============ FAQ ============ -->
+<section class="section">
+  <div class="wrap sec">
+    <div class="sec__hd reveal">
+      <div class="sec__hd__in">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions people actually ask</h2>
+        <p>Anything not here, just ask &mdash; we answer within one working day.</p>
+      </div>
+    </div>
+    <div class="sec__body">
+      <div class="faq reveal">
+      <details><summary>What does it cost? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">It depends which plan fits and how much is already done. Tell us your situation and we'll come back with a straight number &mdash; free.</div></details>
+      <details><summary>I've seen a free app. Why isn't this free? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">An app earns a commission on the products it signs you up to. Nobody earns a commission on a residence-permit appointment or a recognition dossier &mdash; that work is done by people. Use both if you like.</div></details>
+      <details><summary>I've been here a year already. Too late? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">No &mdash; it's the most common way people come to us. We start from where you are, and the first thing we do is find what's been missed.</div></details>
+      <details><summary>Can you start before I land? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">Yes, and it's much better. Apostilles and translations are far easier while you're still at home.</div></details>
+      <details><summary>Do I have to be a BorderPlus nurse? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">No. However you got to Germany, you can use this.</div></details>
+      <details><summary>What if I change hospitals? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">Tell us before you sign anything &mdash; it affects your permit and has to be done in a specific order. Nothing you pay us is tied to your job.</div></details>
+      <details><summary>Is this legal advice? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">No. Anything requiring a licence is done by a licensed partner &mdash; see the section above.</div></details>
+      <details><summary>What happens to my data? <img src="img/chevron-down-outline.svg" alt=""></summary><div class="faq__a">It stays with BorderPlus on EU servers, is used only for your plan, and never goes to a recruiter. Ask us to delete it and we will.</div></details>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Final CTA ============ -->
+<section class="section final">
+  <img class="final__mark" src="img/borderplus-mark.png" alt="" aria-hidden="true">
+  <div class="wrap final__in reveal">
+    <h2>Tell us where you are. We'll tell you what's next.</h2>
+    <p>Free, no obligation, and you don't need a single document to start.</p>
+    <button class="btn btn--light js-open" data-flavour="plan" data-loc="final">Start my settlement plan <span class="arrow">&rarr;</span></button>
+    <p class="final__fine">We reply within one working day, on the channel you choose. We speak <span data-placeholder="true">[English, German, Hindi, Malayalam, Tagalog, Portuguese]</span>.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__fam"><strong>BorderPlus Global Mobility</strong> gets you there &middot; <strong>Settling-as-a-Service</strong> gets you settled &middot; <strong>NursePlus</strong> gets you ready</div>
+    <div class="foot__emp">Recruiting nurses into Germany? Settlement is why they stay. <a class="ulink" href="mailto:partnerships@borderplus.com" data-placeholder="true">Talk to us about your team</a></div>
+    <div class="foot__in">
+      <img class="foot__logo" src="img/borderplus-logo.png" alt="BorderPlus">
+      <p>BorderPlus helps internationally-recruited nurses build a career in Germany.</p>
+      <div class="foot__links">
+        <a href="mailto:support@borderplus.com" data-placeholder="true">[support@borderplus.com]</a>
+        <a href="#" data-placeholder="true">[Impressum]</a>
+        <a href="#" data-placeholder="true">[Privacy notice]</a>
+      </div>
+      <div>&copy; 2026 BorderPlus</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ Sticky mobile bar ============ -->
+<div class="mbar" id="mbar">
+  <button class="btn btn--outline js-open" data-flavour="question" data-loc="mbar-ask">Ask a question</button>
+  <button class="btn btn--primary js-open" data-flavour="plan" data-loc="mbar">Start my plan</button>
+</div>
+
+<!-- ============ Modal ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal__card">
+    <button class="modal__x" id="modalX" aria-label="Close"><img src="img/close-outline.svg" alt=""></button>
+
+    <div id="formWrap">
+      <h2 id="modalTitle">Start your settlement plan</h2>
+      <p class="modal__sub" id="modalSub">Tell us where you are and we'll map every deadline you're facing.</p>
+
+      <form id="leadForm" novalidate>
+        <div class="fld"><label for="fName">Full name</label><input type="text" id="fName" name="name" required><span class="err">We need your name</span></div>
+        <div class="fld"><label for="fPhone">Phone (with country code)</label><input type="tel" id="fPhone" name="phone" inputmode="tel" required><span class="err">We need a number to reach you on</span></div>
+        <div class="fld"><label for="fEmail">Email</label><input type="email" id="fEmail" name="email" required><span class="err">That email doesn't look right</span></div>
+        <div class="fld"><label for="fWhere">Where are you now?</label>
+          <select id="fWhere" name="where" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Not yet in Germany</option>
+            <option>Arriving in the next 3 months</option>
+            <option>Already in Germany</option>
+          </select><span class="err">Please choose one</span></div>
+        <div class="fld"><label for="fNeed">What do you need most?</label>
+          <select id="fNeed" name="need" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Full settlement support</option>
+            <option>Documents and authorities</option>
+            <option>Housing</option>
+            <option>Family reunification</option>
+            <option>Not sure yet</option>
+          </select><span class="err">Please choose one</span></div>
+        <div class="fld"><label for="fChannel">How should we reach you?</label>
+          <select id="fChannel" name="channel" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>WhatsApp</option>
+            <option>Phone call</option>
+            <option>Email</option>
+          </select><span class="err">Please choose one</span></div>
+
+        <div class="consent" id="consentBox">
+          <input type="checkbox" id="fConsent" name="consent" required>
+          <label for="fConsent">BorderPlus may contact me about settlement services.</label>
+          <span class="err">Please tick this so we can reply</span>
+        </div>
+
+        <p class="err" id="formErr" role="alert" style="margin-bottom:12px">Something went wrong. Please try again in a moment.</p>
+        <button type="submit" class="btn btn--primary btn--block" id="modalSubmit">Start my plan</button>
+        <p class="modal__fine">We reply within one working day. Your details stay with BorderPlus, on EU servers, and never go to a recruiter.</p>
+      </form>
+    </div>
+
+    <div class="done" id="doneWrap">
+      <img src="img/checkmark-circle-outline.svg" alt="">
+      <h2>Got it.</h2>
+      <p>A coordinator will be in touch within one working day, on the channel you chose.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/seaas.js"></script>
+</body>
+</html>
